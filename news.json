@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026年12月16日 03:58",
+  "updated_at": "2026年12月16日 12:42",
   "zh": [
     {
-      "title": "苹果 visionOS 27.4 开发者预览版 Beta 发布",
+      "title": "字节跳动发布豆包世界模型 Seed-World 1.0 Preview，支持单图构建可交互场景",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://www.ithome.com/1/042/521.htm"
+      "link": "https://www.ithome.com/1/042/670.htm"
     },
     {
-      "title": "苹果 macOS 27.4 开发者预览版 Beta 发布",
+      "title": "工信部详解新国标：车辆挡位 / 雨刷等应装备实体操纵件",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://www.ithome.com/1/042/520.htm"
+      "link": "https://www.ithome.com/1/042/669.htm"
     },
     {
-      "title": "苹果 iOS/iPadOS 27.4 开发者预览版 Beta 发布",
+      "title": "美国生物技术公司 Colossal：若无毛利部落支持将放弃复活恐鸟计划",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://www.ithome.com/1/042/519.htm"
+      "link": "https://www.ithome.com/1/042/668.htm"
     },
     {
-      "title": "苹果 watchOS 27.4 开发者预览版 Beta 发布",
+      "title": "2028 款宝马 M3 外观设计图曝光，赛道味十足",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://www.ithome.com/1/042/518.htm"
+      "link": "https://www.ithome.com/1/042/667.htm"
     },
     {
-      "title": "漫威电影《复仇者联盟 5》今日上映：预售破 3 亿，口碑两极分化",
+      "title": "OpenAI 最强 AI 模型再秀惊人能力，GPT-6.3 Astra 实测 20 分钟还原碎纸文件",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://www.ithome.com/1/042/514.htm"
+      "link": "https://www.ithome.com/1/042/665.htm"
     },
     {
       "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
@@ -54,29 +54,34 @@
   ],
   "en": [
     {
+      "title": "Sky blue is the future of LG’s RGB LED TVs",
+      "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
+      "link": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027"
+    },
+    {
+      "title": "Gemini’s computer use is now free on Mac",
+      "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+    },
+    {
+      "title": "The New York Times reaches AI licensing deal with Google",
+      "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
+      "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+    },
+    {
+      "title": "Skylight’s latest smart calendars have returned to their best price of the year",
+      "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
+      "link": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal"
+    },
+    {
       "title": "Grand Theft Auto VI on PS5 is discounted for the first time",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
       "link": "https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale"
     },
     {
-      "title": "Bluesky gets an edit button",
+      "title": "FDA approves unproven blood test for multiple cancers; experts wary",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button"
-    },
-    {
-      "title": "Soundcore’s excellent Liberty 5 Pro are matching their Black Friday low",
-      "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://www.theverge.com/gadgets/1056533/anker-soundcore-liberty-5-pro-silent-hill-townfall-deal-sale"
-    },
-    {
-      "title": "Of course the Avengers sat down with Kai Cenat",
-      "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers"
-    },
-    {
-      "title": "AI is getting smarter — and better at hiding what it’s up to",
-      "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
+      "link": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/"
     },
     {
       "title": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
@@ -97,11 +102,6 @@
       "title": "24 states challenge Trump admin's \"unlawful power grab\" over sports gambling",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
       "link": "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/"
-    },
-    {
-      "title": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
-      "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/"
     },
     {
       "title": "The Download: Teaching robots to move and the AI clone economy",
@@ -129,29 +129,29 @@
       "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
     },
     {
-      "title": "AI agents are running into a busywork problem",
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/"
+      "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
     },
     {
-      "title": "Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog",
+      "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/"
+      "link": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/"
     },
     {
-      "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
+      "title": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/"
+      "link": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/"
     },
     {
-      "title": "Tesla gets green light to sell its assisted driving software across the EU",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/"
+      "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
     },
     {
-      "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/"
+      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
     }
   ]
 }
