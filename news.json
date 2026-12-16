@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026年12月16日 12:42",
+  "updated_at": "2026年12月16日 20:02",
   "zh": [
     {
-      "title": "字节跳动发布豆包世界模型 Seed-World 1.0 Preview，支持单图构建可交互场景",
+      "title": "漫威新片《复仇者联盟 5：毁灭之日》豆瓣开分 6.3，暂列系列最低",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://www.ithome.com/1/042/670.htm"
+      "link": "https://www.ithome.com/1/043/091.htm"
     },
     {
-      "title": "工信部详解新国标：车辆挡位 / 雨刷等应装备实体操纵件",
+      "title": "工信部公开征求 Rust 编码规则行业标准报批意见，华为、统信、麒麟等参与起草",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://www.ithome.com/1/042/669.htm"
+      "link": "https://www.ithome.com/1/043/090.htm"
     },
     {
-      "title": "美国生物技术公司 Colossal：若无毛利部落支持将放弃复活恐鸟计划",
+      "title": "Debian 16 正式定名 Gabby，取自《玩具总动员 4》复古玩偶",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://www.ithome.com/1/042/668.htm"
+      "link": "https://www.ithome.com/1/043/088.htm"
     },
     {
-      "title": "2028 款宝马 M3 外观设计图曝光，赛道味十足",
+      "title": "消息称 SK 海力士加入 12 英寸光罩 / 掩膜联盟，改善 High NA EUV 生产效率",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://www.ithome.com/1/042/667.htm"
+      "link": "https://www.ithome.com/1/043/087.htm"
     },
     {
-      "title": "OpenAI 最强 AI 模型再秀惊人能力，GPT-6.3 Astra 实测 20 分钟还原碎纸文件",
+      "title": "英特尔酷睿 Ultra 9 4970K BFC 搭载 Xe3 核显，频率相比 Arrow Lake 提升 55%",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://www.ithome.com/1/042/665.htm"
+      "link": "https://www.ithome.com/1/043/086.htm"
     },
     {
       "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
@@ -54,6 +54,16 @@
   ],
   "en": [
     {
+      "title": "AI shopping is glitchy, messy, and maybe great for business",
+      "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
+      "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism"
+    },
+    {
+      "title": "Detroit can’t hide from Chinese cars forever",
+      "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
+      "link": "https://www.theverge.com/transportation/1057014/congress-ban-chinese-cars-ev-protectionism-privacy"
+    },
+    {
       "title": "Sky blue is the future of LG’s RGB LED TVs",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
       "link": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027"
@@ -67,16 +77,6 @@
       "title": "The New York Times reaches AI licensing deal with Google",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
       "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
-    },
-    {
-      "title": "Skylight’s latest smart calendars have returned to their best price of the year",
-      "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal"
-    },
-    {
-      "title": "Grand Theft Auto VI on PS5 is discounted for the first time",
-      "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale"
     },
     {
       "title": "FDA approves unproven blood test for multiple cancers; experts wary",
@@ -104,6 +104,11 @@
       "link": "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/"
     },
     {
+      "title": "Introducing AI @ Work",
+      "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
+      "link": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/"
+    },
+    {
       "title": "The Download: Teaching robots to move and the AI clone economy",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
       "link": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/"
@@ -124,9 +129,9 @@
       "link": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/"
     },
     {
-      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+      "link": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/"
     },
     {
       "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
@@ -147,11 +152,6 @@
       "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
       "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
-    },
-    {
-      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-      "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
     }
   ]
 }
