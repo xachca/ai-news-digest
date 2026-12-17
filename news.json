@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026年12月17日 14:50",
+  "updated_at": "2026年12月18日 00:24",
   "zh": [
     {
-      "title": "韩国初创公司 Scouter Lab 推出“AI 镜片”：夹在普通眼镜上即可显示翻译、导航",
+      "title": "PHP 8.6.1 等五大版本同步更新：修复多个高危漏洞",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://www.ithome.com/1/043/447.htm"
+      "link": "https://www.ithome.com/1/043/786.htm"
     },
     {
-      "title": "张雪机车与长江存储致态官宣合作，携手征战 W2RC、WSBK",
+      "title": "曝鸿海子公司近百颗英伟达 B200 芯片失窃，涉事员工已被羁押",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://www.ithome.com/1/043/439.htm"
+      "link": "https://www.ithome.com/1/043/784.htm"
     },
     {
-      "title": "富士 X-T6 相机开售：4020 万像素传感器，单机身 13390 元",
+      "title": "可以给“大肥鱼”打电话了，DeepSeek 语音聊天功能上线",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://www.ithome.com/1/043/437.htm"
+      "link": "https://www.ithome.com/1/043/783.htm"
     },
     {
-      "title": "暴力熊推出旗舰导热腻子 TG Putty Extreme，可填充 0.2~3.0mm 间隙",
+      "title": "澎湃 OS 4.0.100.1 Beta 测试版推送，小米 18 Fold「传奇一瞬」、「调色盘」上线",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://www.ithome.com/1/043/415.htm"
+      "link": "https://www.ithome.com/1/043/782.htm"
     },
     {
-      "title": "外媒测试 Win11 自带剪辑工具 Clipchamp：视频 4K 导出需付费解锁",
+      "title": "V社 Steam Deck 掌机迎更新：允许断网后手动切换离线模式",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://www.ithome.com/1/043/414.htm"
+      "link": "https://www.ithome.com/1/043/781.htm"
     },
     {
       "title": "李连杰，已经在用Seedance 2.6了！",
@@ -54,29 +54,49 @@
   ],
   "en": [
     {
-      "title": "This compact 45W power bank with two built-in cables is down to $30",
+      "title": "The Halide camera app is now faster at capturing photos",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale"
+      "link": "https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora"
     },
     {
-      "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+      "title": "Spotify will let you stream your own uploaded music and podcast files anywhere",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply"
+      "link": "https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing"
     },
     {
-      "title": "Alexa is coming to the Amazon Photos app",
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search"
+      "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption"
     },
     {
-      "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
+      "title": "GTA VI had the biggest game launch in US history",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review"
+      "link": "https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us"
     },
     {
-      "title": "I tested several cases for the Switch 2 and these are the best",
+      "title": "GTA VI has made me obsessed with virtual photography",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://www.theverge.com/reviews/691319/best-switch-2-cases"
+      "link": "https://www.theverge.com/entertainment/1056276/gta-6-photography-photo-mode"
+    },
+    {
+      "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
+      "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
+      "link": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/"
+    },
+    {
+      "title": "Science Corp. is making a \"living\" brain implant",
+      "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
+      "link": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/"
+    },
+    {
+      "title": "ESA member states approve 1% of funding required for human spaceflight program",
+      "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
+      "link": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/"
+    },
+    {
+      "title": "Open models had a moment this year: Here's what you need to know about them.",
+      "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
+      "link": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/"
     },
     {
       "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
@@ -84,24 +104,19 @@
       "link": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/"
     },
     {
-      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/"
+      "link": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/"
     },
     {
-      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+      "title": "Why is the world so worried about China’s control of rare earths?",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
+      "link": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/"
     },
     {
-      "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+      "title": "These 10 charts show what changed in AI in 2026",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/"
-    },
-    {
-      "title": "Everyone's pivoting to military space—except this deep space startup",
-      "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/"
+      "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
     },
     {
       "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
@@ -114,44 +129,29 @@
       "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
     },
     {
-      "title": "Modernizing enterprise infrastructure for AI",
+      "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
+      "link": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/"
     },
     {
-      "title": "Making data security an advantage in the AI era",
+      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
+      "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/"
     },
     {
-      "title": "Introducing AI @ Work",
+      "title": "TikTok fined $2B by EU over harmful impact of its ‘addictive design’",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/"
+      "link": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/"
     },
     {
-      "title": "How Higgsfield built a fast-growing business around AI video",
+      "title": "Crux raises $100M Series C to help finance energy for the AI buildout",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
+      "link": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/"
     },
     {
-      "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+      "title": "Spotify now lets users upload and stream their own audio across devices",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/"
-    },
-    {
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
-    },
-    {
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
-    },
-    {
-      "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
-      "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/"
+      "link": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/"
     }
   ]
 }
