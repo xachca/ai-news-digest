@@ -1,33 +1,63 @@
 {
-  "updated_at": "2027年01月02日 02:18",
+  "updated_at": "2027年01月02日 15:27",
   "zh": [
     {
-      "title": "DDR5 太贵：AMD 宣布让 AM4 再战一年，2027 继续支持并扩充入门级 CPU 产品线",
+      "title": "奕境汽车回应办公地将迁至成都：并非脱离东风独立，与华为乾崑合作不变",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://www.ithome.com/1/050/845.htm"
+      "link": "https://www.ithome.com/1/050/957.htm"
     },
     {
-      "title": "奕境总经理曾清林谈“L3 自动驾驶”：现售车型能否升级由法规、标准和准入审查来回答",
+      "title": "旧手机再就业：数十部谷歌 Pixel 组成机架设备，整合 640GB 内存、80 颗 TPU",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://www.ithome.com/1/050/843.htm"
+      "link": "https://www.ithome.com/1/050/956.htm"
     },
     {
-      "title": "第三方开发者让苹果芯片 Mac 时隔多年重获外接显卡支持，M4 Mac mini + 英伟达 RTX PRO 6000 跑分逼近 M5 Ultra",
+      "title": "跨年夜遭验证码短信轰炸，韩路赞华为手机自动屏蔽“真贴心”",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://www.ithome.com/1/050/841.htm"
+      "link": "https://www.ithome.com/1/050/955.htm"
     },
     {
-      "title": "AI 辅助攻击 4 个月增 91 倍：网安团队满负荷，超六成从业者称缺人",
+      "title": "英伟达 RTX 2070 Super 显卡成功开核，CUDA 核心数追平 RTX 2080 Super",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://www.ithome.com/1/050/840.htm"
+      "link": "https://www.ithome.com/1/050/954.htm"
     },
     {
-      "title": "米其林承认遭遇网络安全事件：已着手隔离受影响系统，争取尽快恢复正常运营",
+      "title": "AI 录音设备厂商 Plaud 确认数据泄露，部分用户转写与摘要被访问",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://www.ithome.com/1/050/839.htm"
+      "link": "https://www.ithome.com/1/050/952.htm"
+    },
+    {
+      "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+      "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
+      "link": "https://www.qbitai.com/2027/01/520632.html"
+    },
+    {
+      "title": "把AI训疯的研究，顶会ICLR给全满分",
+      "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
+      "link": "https://www.qbitai.com/2027/01/520618.html"
+    },
+    {
+      "title": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
+      "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
+      "link": "https://www.qbitai.com/2027/01/520603.html"
+    },
+    {
+      "title": "越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器",
+      "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
+      "link": "https://www.qbitai.com/2027/01/520542.html"
+    },
+    {
+      "title": "OpenAI也在偷偷回传用户隐私数据……",
+      "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
+      "link": "https://www.qbitai.com/2027/01/520518.html"
     }
   ],
   "en": [
+    {
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
+      "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+    },
     {
       "title": "Google raises Pixel 11 prices by up to $350",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
@@ -49,9 +79,9 @@
       "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
     },
     {
-      "title": "What to expect at CES 2027",
+      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect"
+      "link": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/"
     },
     {
       "title": "Bacterial debris can reset cells' internal clocks",
@@ -72,11 +102,6 @@
       "title": "Strange prehistoric squid was the chunkiest of its kind",
       "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
       "link": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/"
-    },
-    {
-      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
-      "summary": "AI助手可生成100字内的简体中文/英文科技新闻摘要，支持中英文输出。",
-      "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/"
     },
     {
       "title": "Until breathing feels good",
